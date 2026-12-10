@@ -12,29 +12,50 @@ I work on two questions that meet in the middle. One is where the Chinese langua
 
 ### Chengjun · 成均古文献标注平台
 
-A local application for reading and annotating excavated texts and classical works: text, notes and entity reference in three columns, notes layered by who is speaking, rare glyphs shown where they stand.
+Chengjun is, for now, a local application: it runs on a single machine, with no server and no account. It serves the reading and annotation of excavated texts and classical works, and what separates it from an ordinary document tool is a matter of layout — text, notes and entity reference occupy parallel columns that remain in view at the same time.
 
-It began with a small need — giving a reading-group report a form better than slides. A manuscript already prepared for a seminar is converted, quickly if an agent does it, and comes out as a self-contained page.
+It began with a seminar report. Excavated texts commonly survive as 集释, a variorum in which the accumulated commentary of successive periods and different hands gathers around a short passage, which may carry dozens of notes for a few lines of text. Set in the usual way — text above, notes below or at the foot of the page — such a document becomes unreadable: every note sends the eye away and the reader loses the line under annotation. Reading this material has always meant living with that difficulty. What was missing was an infrastructure built for it.
 
-The next step is running it online, with several people annotating at once, so that close reading of classical texts leaves behind data worth reusing — the base layer of a corpus for Chinese historical linguistics.
+The next step is to move the platform online, so that several readers can annotate one document at once. The present version remains deliberately local and self-contained.
 
-成均古文献标注平台是一个本地应用，用来读和标注出土文献与古籍：正文、注释、实体百科三栏并置，注按说话人分层，生僻字原位显示。它起初只是为一件小事做的——给一次读书会汇报一个比幻灯片更像样的形式。为组会准备好的文稿，经一次转换（有 agent 的话很快），就变成一个能直接翻的页面。下一步是搬到线上，几个人同时标注，让细读留下的东西能再用——汉语史语料库的底层。
+成均古文献标注平台目前是一个本地应用：单机运行，不需要服务器，也不需要账号。它服务于出土文献与古籍的阅读和标注；与一般文档工具的区别在版面本身——正文、注释与实体释义分栏并置，同屏可见。
+
+它的起点是一次组会汇报。出土文献的通行形态是集释：历代、各家之说层层累积，一段短小的正文往往承载数十条注释。这类材料若按常规排法处理——正文在上，注释在下或作脚注——阅读时便要反复上下翻检，注与文之间的对应关系难以维持。这是读古文献材料长期存在的困难，所缺的是一种为它而设的基础设施。
+
+下一步是把平台迁到线上，使多人能够同时对同一份文献作标注；目前的版本仍刻意保持本地与自足。
 
 ### Yanzhen Corpus · 雁阵语料库
 
-Yanzhen is less a collection than a way of making one.
+Yanzhen Corpus is not a collection of texts but a procedure for building one.
 
-The name is a pun: 验证语料库, "the corpus that verifies", sounds like 雁阵 — geese in formation. Documents and small corpora line up like birds, each one a wing.
+The name is a pun: 验证语料库, "the corpus that verifies", sounds like 雁阵 — geese in formation. Documents and small corpora line up like birds in flight.
 
-The division of labour is the point. The scholar asks the question and passes judgement; the agent designs the retrieval, runs it, and returns the evidence. That shortens the road from a hunch to a checked result, and aims at a change of scale — wider coverage, finer detail, more theory. What it assumes is that judgement, and taste, stay on the human side. It runs on a local machine for now.
+What matters is the division of labour inside a human–machine loop. The scholar poses the question and judges what comes back; the agent designs a retrieval plan — usually a compound one, several conditions at once — executes it, and returns the evidence to the scholar. The scholar decides again. It is a human-in-the-loop procedure, and it can be run repeatedly.
 
-雁阵语料库与其说是收藏，不如说是造语料库的办法。名字是谐音：验证语料库，听起来像雁阵——一部部文献、一个个小语料库排成队，像雁。分工才是重点：人提问、人下判断；agent 设计检索方案、跑出来、把证据交回。这样一个猜想走到一个被验证的结论，路短了很多；要的是尺度上的变化——更宽、更细、更讲理论。这套安排假定的是：判断和品味留在人这一边。现在跑在本地。
+What this changes is not the volume of material but the range of what can be checked. The view can be wider, the survey finer-grained, and a theoretical claim can be brought to the evidence early — either to be supported by it, or to be found unsupported before more is built on it.
+
+The arrangement rests on a single conviction: judgement, and taste, stay on the human side. The corpus runs on a local machine for now; a server version becomes worth building once the collection is complete enough to share.
+
+雁阵语料库不是一批语料，而是一套造语料的程序。
+
+名字是谐音：验证语料库——"用来验证的语料库"，读起来像雁阵。一部部文献、一个个小型语料库依次排列，如雁之成阵。
+
+要紧的是人机协同中的分工。研究者提出问题，并对返回的结果作出判断；agent 设计检索方案（往往是复合的，多个条件同时成立），把它跑出来，再把证据交回研究者手上；研究者再作一次判断。这是一个把人放在回路中的流程，可以反复运行。
+
+它改变的不是材料的数量，而是可核查的范围：视野可以更宽，调查可以更细；理论上的判断能较早拿到材料上的支持，也能较早发现材料并不支持它，而不至于在可疑的前提上继续搭建。
+
+这套安排基于一个想法——判断与品味留在人这一边。语料库目前跑在本地；等语料建得足够完整、可以共享，再考虑迁到云服务器上。
 
 ### Skills
 
 Two agent skills, published with local paths and personal material removed; each states what it is for and how it proceeds.
 
-- **文鳞册 · bibliography** — naming, bookmarking and ledger-keeping for a growing library of articles and monographs.
-- **同经异译与梵汉对勘 · parallel texts** — finding the parallel translations of a Buddhist scripture and aligning Sanskrit against Chinese.
+- **文鳞册 · bibliography** — less a program than a procedure for taking a file in. A new PDF is renamed to a bibliographic convention, given a layered bookmark outline, entered in a ledger and filed; afterwards it opens with a legible table of contents and can be cited without further searching. I manage my library this way rather than through a reference manager, because the reading and the notes happen locally, on the machine.
 
-两个 agent skill，发布时去掉本地路径与个人信息，只讲用途和步骤：文鳞册——文献的命名、书签与台账；同经异译与梵汉对勘——找一部经的异译，把梵汉对齐。
+- **同经异译与梵汉对勘 · parallel texts** — given a passage from a Chinese Buddhist translation, locate the other translations of the same scripture and align the Sanskrit where it survives.
+
+两个 agent skill，发布时去掉本地路径与个人信息，只说明用途与步骤。
+
+- **文鳞册 · 文献管理** —— 与其说是软件，不如说是一套入库程序：一份新的 PDF 到手，按文献格式改名、插入分层书签、登记入台账、归入相应位置。此后每次打开，目录清楚，引用可直接取用，不必再翻查。这是我自己管理文献的办法——没有用文献管理软件，习惯在本地读、在本地做笔记——所以它只解决一件事：一份文件下载之后，怎样才算真正入了库。
+
+- **同经异译与梵汉对勘** —— 给定一段汉译佛典，找出同一部经的其他译本，并在梵本存世处作梵汉对齐。

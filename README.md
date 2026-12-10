@@ -12,13 +12,13 @@ My work has two sides: how the Chinese language took shape historically, and how
 
 ### Chengjun · 成均古文献标注平台
 
-Chengjun is a local application for now: it runs on one machine, with no server and no account. It handles the reading and annotation of excavated texts and classical works. What sets it apart from an ordinary document editor is the layout — text, notes and entity reference sit in parallel columns and stay in view together.
+Chengjun is a local application for now: everything runs on one machine, with nothing uploaded and no account. It handles the reading and annotation of excavated texts and classical works. What sets it apart from an ordinary document editor is the layout — text, notes and entity reference sit in parallel columns and stay in view together.
 
 The project came out of a seminar report. Excavated texts usually reach us as 集释, a variorum in which commentary from different periods and different scholars accumulates around a short passage, so that a few lines of text may carry dozens of notes. Laid out the usual way — text above, notes below or at the foot of the page — reading means travelling back and forth, and the note loses its text. This is an old problem in reading such material, and it calls for digital infrastructure built to solve it; the platform is one attempt.
 
 The next step is to put it online, so that several readers can annotate the same document at once.
 
-成均古文献标注平台目前是本地应用：单机运行，不依赖服务器与账号。它处理的是出土文献与古籍的阅读和标注，与一般文档工具的区别在版面——正文、注释、实体释义分栏并置，同屏可见。
+成均古文献标注平台目前是本地应用：全部跑在自己机器上，不上传任何内容，也不需要账号。它处理的是出土文献与古籍的阅读和标注，与一般文档工具的区别在版面——正文、注释、实体释义分栏并置，同屏可见。
 
 这个项目起于一次组会汇报。出土文献多以集释的形式流传，历代各家之说层层累积，一小段正文往往带着几十条注。若照常规排法，正文在上、注释在下或作脚注，读的时候就得来回翻检，注与文对不上号。这是读古文献的老问题，需要一种专门解决它的数字基础设施；这个平台就是一次尝试。
 
@@ -46,13 +46,13 @@ The corpus runs on a local machine for now; a server version makes sense once it
 
 ### Skills
 
-Two agent skills, published with local paths and personal material removed; each states what it is for and how it proceeds.
+Two agent skills, each written as a procedure: what it is for, and how it proceeds.
 
 - **文鳞册 · [wenlin-bibliography](https://github.com/Tokenswim/wenlin-bibliography)** — a filing procedure rather than a program. A newly downloaded PDF is renamed to a bibliographic convention, given a layered bookmark outline, entered in a ledger and filed where it belongs; from then on it opens with a legible table of contents and can be cited without searching. I do not use a reference manager — the reading and the notes happen locally — so the procedure answers one question: what has to happen before a downloaded file counts as part of the library.
 
 - **同经异译与梵汉对勘 · [buddhist-parallel-corpus](https://github.com/Tokenswim/buddhist-parallel-corpus)** — given a passage from a Chinese Buddhist translation, locate the other translations of the same scripture and align the Sanskrit where it survives.
 
-两个 agent skill，发布时去掉本地路径与个人信息，只说明用途与步骤。
+两个 agent skill，都写成步骤：做什么用，怎么走。
 
 - **文鳞册** —— 一套文献入库的做法，不是软件。新下载的 PDF 按文献格式改名、插入分层书签、登记入台账、归到相应位置；此后每次打开，目录清楚，引用可直接取用。我没有用文献管理软件，习惯在本地读、在本地做笔记，所以这套程序只解决一件事：一份文件下载之后，怎样才算真正入了库。
 

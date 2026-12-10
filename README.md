@@ -46,9 +46,9 @@ The corpus runs on a local machine for now; a server version makes sense once it
 
 Two agent skills, published with local paths and personal material removed; each states what it is for and how it proceeds.
 
-- **文鳞册 · bibliography** — a filing procedure rather than a program. A newly downloaded PDF is renamed to a bibliographic convention, given a layered bookmark outline, entered in a ledger and filed where it belongs; from then on it opens with a legible table of contents and can be cited without searching. I do not use a reference manager — the reading and the notes happen locally — so the procedure answers one question: what has to happen before a downloaded file counts as part of the library.
+- **文鳞册 · [wenlin-bibliography](https://github.com/Tokenswim/wenlin-bibliography)** — a filing procedure rather than a program. A newly downloaded PDF is renamed to a bibliographic convention, given a layered bookmark outline, entered in a ledger and filed where it belongs; from then on it opens with a legible table of contents and can be cited without searching. I do not use a reference manager — the reading and the notes happen locally — so the procedure answers one question: what has to happen before a downloaded file counts as part of the library.
 
-- **同经异译与梵汉对勘 · parallel texts** — given a passage from a Chinese Buddhist translation, locate the other translations of the same scripture and align the Sanskrit where it survives.
+- **同经异译与梵汉对勘 · [buddhist-parallel-corpus](https://github.com/Tokenswim/buddhist-parallel-corpus)** — given a passage from a Chinese Buddhist translation, locate the other translations of the same scripture and align the Sanskrit where it survives.
 
 两个 agent skill，发布时去掉本地路径与个人信息，只说明用途与步骤。
 

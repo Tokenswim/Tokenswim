@@ -24,6 +24,8 @@ The next step is to put it online, so that several readers can annotate the same
 
 下一步是把平台搬到线上，让多人可以同时标注同一份文献。
 
+[下载 · macOS / Windows · v1.0.1](https://github.com/Tokenswim/chengjun-platform/releases) ｜ [使用说明](https://github.com/Tokenswim/chengjun-platform)
+
 ### Yanzhen Corpus · 雁阵语料库
 
 Yanzhen is a corpus of Chinese historical texts, built locally: transmitted works, excavated manuscripts and Buddhist translations from the pre-Qin period to the early modern, arranged in layers — base texts, parallel passages, and the variorum layer for excavated texts — with every retrieval returning a source coordinate and every text carrying a trust grade. The name comes from 验证, "to verify": 验证语料库 sounds like 雁阵, geese in formation, documents and small corpora lined up like birds.

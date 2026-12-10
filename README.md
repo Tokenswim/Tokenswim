@@ -4,9 +4,9 @@ I work on the historical syntax, morphology and word-formation of Chinese, and o
 
 PhD student in Chinese Linguistics, Zhejiang University
 
-My work has two sides: how the Chinese language took shape historically, and how classical texts should be read in the light of that history. The first is a question about language, the second a question about reading. Neither can be settled within a single period or a single body of material, so the evidence has to come from across the record — pre-Qin and Han manuscripts, medieval Buddhist translations, Dunhuang documents. A good part of the work ends in annotation and corpus building, which is where the tools on this page come from.
+My work has two sides: how the Chinese language took shape historically, and how classical texts should be read in the light of that history. The first is a question about language, the second a question about reading. Neither can be settled within a single period or a single body of material, so the evidence has to come from across the record — pre-Qin and Han manuscripts, medieval Buddhist translations, Dunhuang documents, among others. A good part of the work ends in annotation and corpus building, which is where the tools on this page come from.
 
-我关心两件事：汉语是怎样历史地形成的，古书该怎样放在汉语史的眼光下读。前者关乎语言自身的变化，后者关乎文献的解读。两者都不能靠一个断代、一批材料来回答，因此取用的语料必须是通代的——先秦两汉的出土文献、中古译经、敦煌文献，都在范围之内。研究做到后来，相当一部分精力落在标注与语料库上；这一页上的工具，多半由此而来。
+我关心两件事：汉语是怎样历史地形成的，古书该怎样放在汉语史的眼光下读。前者关乎语言自身的变化，后者关乎文献的解读。两者都不能靠一个断代、一批材料来回答，因此取用的语料必须是跨时代的——先秦两汉的出土文献、中古译经、敦煌文献等等，都在范围之内。研究做到后来，相当一部分精力落在标注与语料库上；这一页上的工具，多半由此而来。
 
 ## Tools
 

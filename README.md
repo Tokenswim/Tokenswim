@@ -24,7 +24,7 @@ The next step is to put it online, so that several readers can annotate the same
 
 下一步是把平台搬到线上，让多人可以同时标注同一份文献。
 
-[使用说明](https://github.com/Tokenswim/chengjun-platform) ｜ 安装包在 Releases 页
+[下载 · macOS / Windows · v1.0.1](https://github.com/Tokenswim/chengjun-platform/releases/tag/v1.0.1) ｜ [使用说明](https://github.com/Tokenswim/chengjun-platform)
 
 ### Yanzhen Corpus · 雁阵语料库
 
